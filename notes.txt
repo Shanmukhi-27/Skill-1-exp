@@ -1,1 +1,2 @@
 This project demonstrates Git version control.
+Fixed a critical bug in the project.
